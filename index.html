@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Advice generator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    :root{
+    --Blue200: hsl(193, 38%, 86%);
+--Green300: hsl(150, 100%, 66%);
+/* ### Neutral */
+--Blue600: hsl(217, 19%, 38%);
+--Blue900: hsl(217, 19%, 24%);
+--Blue950: hsl(218, 23%, 16%);
+
+    }
+    body{
+      background-color: var(--Blue950);
+    }
+    .container{
+      background-color: var(--Blue900);
+      margin-block-start: 100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-radius: 10px;
+      margin-bottom: 50px;
+    }
+    h1{
+      color: var(--Green300);
+      text-align: center;
+      font-size: clamp(15px,2vh,30px);
+      padding-block-start: 30px;
+    }
+    #Advice{
+      color: var(--Blue200);
+      text-align: center;
+    }
+    .divider-img{
+      margin-block-start: 60px;
+    }
+   
+    #btn{
+      background-color: var(--Green300);
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      border: none;
+      align-self: center;
+      text-align: center;
+      transform: translatey(40px);
+    }
+    #btn:hover{
+          box-shadow: 0 0 30px  5px var(--Green300);
+        }
+        @media (min-width:45.4375rem) {
+          .container{
+            width: 450px;
+            height:250px;
+            position: absolute;
+            left: 400px;
+            top:90px
+          }
+          
+          
+        }
+
+  </style>
+</head>
+<body>
+<main>
+  <div class="container">
+  <h1>Advice ID goes here</h1>
+  <p id="Advice"></p>
+  <picture class="divider-img">
+    <source media="(min-width:768px )" srcset="images/pattern-divider-desktop.svg">
+      <img src="images/pattern-divider-mobile.svg" alt="pattern-divider-mobile">
+
+  </picture>
+  <button type="button" id="btn"><img src="images/icon-dice.svg" alt="image"></button>
+
+  </div>
+</main>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">FARAH AHMED DAWOD</a>.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
