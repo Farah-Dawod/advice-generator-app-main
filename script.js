@@ -8,7 +8,7 @@ myHttp.send()
 myHttp.addEventListener("readystatechange", function () {
     if(myHttp.readyState===4&&myHttp.status===200){
         const data=JSON.parse(myHttp.response)
-console.log(data.slip.advice)
+// console.log(data.slip.advice)
     Advice.textContent=data.slip.advice
 
     }})

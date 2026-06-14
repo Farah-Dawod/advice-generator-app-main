@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@800&display=swap" rel="stylesheet">
   
   <title>Frontend Mentor | Advice generator app</title>
 
@@ -23,50 +26,59 @@
     }
     body{
       background-color: var(--Blue950);
+      font-family: 'Manrope', sans-serif;
+       font-weight: 800;
     }
     .container{
       background-color: var(--Blue900);
-      margin-block-start: 100px;
+      margin-block-start: 6.25rem;
       display: flex;
       flex-direction: column;
       align-items: center;
-      border-radius: 10px;
-      margin-bottom: 50px;
+      border-radius: 0.625rem;
+      margin-inline-start: 0.3125rem;
+      height: 17.5rem;
+      width: 21.875rem;
+      position: absolute;
     }
     h1{
       color: var(--Green300);
       text-align: center;
-      font-size: clamp(15px,2vh,30px);
-      padding-block-start: 30px;
+      font-size: clamp(0.9375rem,2vh,1.875rem);
+      padding-block-start: 1.875rem;
     }
     #Advice{
       color: var(--Blue200);
       text-align: center;
+      font-size: medium;
     }
     .divider-img{
-      margin-block-start: 60px;
+position: absolute;
+bottom: 3.75rem;
+
     }
    
     #btn{
       background-color: var(--Green300);
       border-radius: 50%;
-      width: 50px;
-      height: 50px;
+      width: 3.125rem;
+      height: 3.125rem;
       border: none;
       align-self: center;
       text-align: center;
-      transform: translatey(40px);
+      position: absolute;
+      bottom: -1.3125rem;
     }
     #btn:hover{
-          box-shadow: 0 0 30px  5px var(--Green300);
+          box-shadow: 0 0 1.875rem  0.3125rem var(--Green300);
         }
         @media (min-width:45.4375rem) {
           .container{
-            width: 450px;
-            height:250px;
+            width: 28.125rem;
+            height:15.625rem;
             position: absolute;
-            left: 400px;
-            top:90px
+            left: 25rem;
+            top:5.625rem
           }
           
           
@@ -80,7 +92,7 @@
   <h1>Advice ID goes here</h1>
   <p id="Advice"></p>
   <picture class="divider-img">
-    <source media="(min-width:768px )" srcset="images/pattern-divider-desktop.svg">
+    <source media="(min-width:48rem )" srcset="images/pattern-divider-desktop.svg">
       <img src="images/pattern-divider-mobile.svg" alt="pattern-divider-mobile">
 
   </picture>
